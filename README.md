@@ -1,4 +1,4 @@
-## Josué Assivadam Infante
+## Josué Infante
 
 Geólogo (Ingeniero en Geociencias), con experiencia de campo y de oficina en Venezuela. Desarrollo aplicaciones de geología con datos verificados contra su fuente original.
 
