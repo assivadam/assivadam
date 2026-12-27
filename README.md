@@ -1,6 +1,6 @@
 ## Josué Infante
 
-Geólogo (Ingeniero en Geociencias), con experiencia de campo y de oficina en Venezuela. Desarrollo aplicaciones de geología con datos verificados contra su fuente original.
+Geólogo (Ingeniero en Geociencias), formado en Venezuela y radicado en Buenos Aires. Desarrollo aplicaciones y mapas de geología a partir de fuentes publicadas.
 
 **Proyectos**
 
